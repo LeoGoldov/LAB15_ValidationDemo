@@ -74,6 +74,7 @@ ValidationDemo/
 ├── codevalidator.h / .cpp     — собственный валидатор (QValidator + QRegularExpression)
 ├── statistics.h / .cpp        — Q_ASSERT / Q_ASSERT_X, сводка
 └── mainwindow.h / .cpp        — форма с валидаторами, журнал действий
+```
 ##Разбор ошибок и их решений
 1. QRegularExpressionValidator: No such file.
 Причина: Не подключён модуль.
